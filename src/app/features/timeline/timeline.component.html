@@ -84,13 +84,13 @@
               </div>
             </div>
 
-            <div *ngIf="p.repoUrl || p.repoPrivate || p.appStoreUrl || p.playStoreUrl" class="flex flex-wrap gap-3">
+            <div *ngIf="p.repoUrl || p.repoPrivate || p.appStoreUrl || p.playStoreUrl" class="flex flex-wrap items-center gap-3">
               <a
                 *ngIf="p.appStoreUrl"
                 [href]="p.appStoreUrl"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 text-xs font-mono px-4 py-2.5 rounded-lg border border-line text-paper hover:border-teal/50 hover:text-teal transition-colors"
+                class="card-action"
               >
                 <img [src]="iconUrl('appstore')" (error)="onIconError($event)" alt="" class="w-4 h-4" loading="lazy" />
                 App Store
@@ -100,7 +100,7 @@
                 [href]="p.playStoreUrl"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 text-xs font-mono px-4 py-2.5 rounded-lg border border-line text-paper hover:border-teal/50 hover:text-teal transition-colors"
+                class="card-action"
               >
                 <img [src]="iconUrl('googleplay')" (error)="onIconError($event)" alt="" class="w-4 h-4" loading="lazy" />
                 Google Play
@@ -110,14 +110,14 @@
                 [href]="p.repoUrl"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 text-xs font-mono px-4 py-2.5 rounded-lg border border-line text-paper hover:border-teal/50 hover:text-teal transition-colors"
+                class="card-action"
               >
                 Ir para o repositório
                 <span aria-hidden="true">↗</span>
               </a>
               <span
                 *ngIf="p.repoPrivate"
-                class="inline-flex items-center gap-2 text-xs font-mono px-4 py-2.5 rounded-lg border border-line text-mist cursor-default"
+                class="card-badge"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
